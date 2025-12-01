@@ -1,0 +1,9 @@
+1、启动虚拟环境conda activate class_attendance
+2、测试案例python retinaface_test.py
+3、批量裁剪python retina_detect_faces.py
+
+
+优化
+1、抽帧更频繁，形成更多图片
+2、针对小脸、漏检进行超参优化
+3、用gpu加速
